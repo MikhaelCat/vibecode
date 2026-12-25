@@ -319,6 +319,7 @@ bash scripts/docker_smoke.sh
 
 ## Лицензии
 
+- Исходный код проекта: **All Rights Reserved** — запрещены несанкционированные форки, копирование, распространение, модификация и обучение/парсинг ИИ (включая отказ от TDM по Art. 4(3) EU DSM Directive) без письменного разрешения [MikhaelCat](https://github.com/MikhaelCat). См. [`LICENSE`](LICENSE).
 - © OpenStreetMap contributors, ODbL (данные и тайлы карты).
 - Яндекс.Погода — данные сервиса, используются как живой источник прогноза.
 - Open-Meteo, CC BY 4.0.

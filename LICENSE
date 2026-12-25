@@ -1,21 +1,73 @@
-MIT License
+PROPRIETARY LICENSE — ALL RIGHTS RESERVED
+NO UNAUTHORIZED FORKING, COPYING, REDISTRIBUTION, OR AI/ML TRAINING
 
-Copyright (c) 2026 Mikhael
+Copyright (c) 2026 Mikhael (MikhaelCat). All Rights Reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. NO LICENSE GRANTED
+This repository and all original source code, scripts, binaries, documentation,
+writeups, assets, configurations, and other materials contained herein
+(collectively, the "Work") are proprietary and protected by copyright and
+applicable intellectual property laws.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+No license or right is granted, by implication, estoppel, or otherwise, to use
+the Work except for passive viewing on the official GitHub repository page:
+https://github.com/MikhaelCat/vibecode
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. PROHIBITED ACTIONS (WRITTEN PERMISSION REQUIRED)
+Without the prior, express, written permission of the copyright holder, you may
+NOT:
+  - Fork, clone for redistribution, mirror, republish, or host copies of the
+    Work (in whole or in part) on any platform, public or private;
+  - Copy, reproduce, distribute, sublicense, rent, lease, lend, sell, or
+    otherwise transfer the Work or any portion thereof;
+  - Modify, adapt, translate, merge, refactor, or create derivative works based
+    on the Work;
+  - Incorporate any part of the Work into commercial, non-commercial, internal,
+    or open-source projects, products, or services;
+  - Remove, obscure, or alter any copyright, attribution, or license notice.
+
+The technical availability of GitHub's "Fork", "Clone", or "Download" features
+on a public repository does NOT constitute permission, authorization, or an
+implied license to fork, copy, redistribute, or create derivative works.
+
+3. PROHIBITION ON AI, MACHINE LEARNING, AND TEXT & DATA MINING (TDM)
+Without the prior, express, written permission of the copyright holder, the Work
+may NOT be:
+  - Scraped, crawled, harvested, indexed, archived, or collected by any
+    automated tool, bot, spider, or data pipeline;
+  - Used to train, pre-train, fine-tune, align, reinforce, validate, test,
+    evaluate, or benchmark any artificial intelligence (AI), machine learning
+    (ML), large language model (LLM), code-generation, autocomplete, or
+    foundation model (commercial or non-commercial);
+  - Included in any training dataset, corpus, vector database, embedding store,
+    or retrieval-augmented generation (RAG) index;
+  - Used to generate synthetic training data or derived model weights.
+
+Pursuant to Article 4(3) of Directive (EU) 2019/790 (the EU Digital Single
+Market Directive) and all equivalent provisions in other jurisdictions, the
+copyright holder expressly reserves all rights with respect to text and data
+mining (TDM) and automated analysis of the Work.
+
+3.1 THIRD-PARTY DATA & PRIOR CONTRIBUTIONS
+External data sources and map tiles (including OpenStreetMap/ODbL, Open-Meteo,
+Yandex Weather, VL.ru, and OSRM) retain their respective upstream licenses.
+Contributions previously submitted by other contributors under the MIT License
+remain governed by the terms under which they were contributed unless
+otherwise agreed by their respective authors.
+
+4. PRIOR VERSIONS AND PERMISSION REQUESTS
+This license governs all copyrightable material authored by Mikhael (MikhaelCat)
+from the effective date of this notice forward. It does not retroactively
+revoke permissions previously granted under earlier license notices for older
+releases already distributed prior to this change.
+
+To request written permission (including permission to fork, redistribute, or
+use the Work), contact the copyright holder via:
+https://github.com/MikhaelCat
+
+5. NO WARRANTY & LIMITATION OF LIABILITY
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER
+BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN
+CONNECTION WITH THE WORK OR ITS USE.

@@ -4,8 +4,8 @@ version = "0.1.0"
 edition = "2021"
 default-run = "travel-ai"
 description = "AI travel assistant backend for Primorsky Krai"
-license = "MIT"
-
+license-file = "LICENSE"
+publish = false
 [dependencies]
 anyhow = "1"
 async-trait = "0.1"
